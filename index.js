@@ -9,7 +9,7 @@ const PORT = 3000;
 
 // --- SERVER ROUTES (API Endpoints) ---
 
-// A. Home Route (GET /)
+// A. Home Route (GET /) edit ditp
 // This handles requests to the base URL (e.g., http://localhost:3000/)
 app.get('/', (req, res) => {
   // res.send() is a quick way to send a response back to the client
